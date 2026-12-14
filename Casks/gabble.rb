@@ -1,6 +1,6 @@
 cask "gabble" do
-  version "1.2.0"
-  sha256 "ac6d05870825c782b3bfd566fc4a446935cbc48322432b8e7a649aedc957165e"
+  version "1.2.1"
+  sha256 "4aebdbafaca22bc55b9980c15792a24963fcf985ea5518ad3b7d7aa3dd2f78c8"
 
   url "https://github.com/iammayron/gabble/releases/download/v#{version}/Gabble-#{version}-arm64.dmg"
   name "Gabble"
